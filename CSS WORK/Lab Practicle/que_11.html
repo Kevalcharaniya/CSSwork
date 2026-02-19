@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo-Classes & Pseudo-Elements</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        /* Link states */
+        a {
+            color: navy;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        a:active {
+            color: green;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        /* First line styling */
+        p::first-line {
+            font-weight: bold;
+            color: darkblue;
+        }
+
+        /* Decorative ::before for heading */
+        h2::before {
+            content: "★ ";
+            color: orange;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Heading with Decoration</h2>
+
+    <p>
+        This is a paragraph demonstrating pseudo-elements. The first line of this 
+        paragraph appears styled differently from the rest of the text. CSS makes it simple to 
+        apply such effects using ::first-line.
+    </p>
+
+    <h3>Useful Links</h3>
+    <a href="#">Home</a><br><br>
+    <a href="#">About</a><br><br>
+    <a href="#">Contact</a>
+
+</body>
+</html>

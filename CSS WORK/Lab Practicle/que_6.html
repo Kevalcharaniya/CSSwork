@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        /* Main container as Flexbox */
+        .container {
+            display: flex;
+            flex-direction: column;      /* column layout */
+            align-items: center;         /* center horizontally */
+            text-align: center;
+            padding: 20px;
+        }
+
+        header, main, footer {
+            width: 90%;
+            background: #e3e3e3;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        /* Change layout to row for screens wider than 768px */
+        @media (min-width: 768px) {
+            .container {
+                flex-direction: row;      /* row layout */
+                justify-content: space-around;
+            }
+
+            header, main, footer {
+                width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>Header Section</header>
+        <main>Main Content Section</main>
+        <footer>Footer Section</footer>
+    </div>
+
+</body>
+</html>

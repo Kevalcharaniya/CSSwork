@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Variables</title>
+
+    <style>
+        /* Define CSS Variables */
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #6c757d;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+            color: var(--text-color);
+        }
+
+        header, main, footer {
+            background: var(--secondary-color);
+            color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Website Header</h2>
+        <p>This uses CSS variables.</p>
+    </header>
+
+    <main>
+        <h2>Main Content</h2>
+        <p>Changing the CSS variables will change the whole theme.</p>
+    </main>
+
+    <footer>
+        <h2>Footer Section</h2>
+        <p>Reusable colors with variables.</p>
+    </footer>
+
+</body>
+</html>

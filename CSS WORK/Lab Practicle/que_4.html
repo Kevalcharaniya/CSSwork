@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Styled Lists</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        /* Remove default markers */
+        ul, ol {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        /* Custom marker for unordered list */
+        ul li::before {
+            content: "✔ ";       /* custom symbol */
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Custom marker for ordered list */
+        ol li::before {
+            content: "★ ";       /* custom symbol */
+            color: navy;
+            font-weight: bold;
+        }
+
+        li {
+            color: #333;
+            margin: 5px 0;
+            font-size: 18px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Unordered List</h2>
+    <ul>
+        <li>HTML Basics</li>
+        <li>CSS Styling</li>
+        <li>JavaScript Intro</li>
+    </ul>
+
+    <h2>Ordered List</h2>
+    <ol>
+        <li>Step One</li>
+        <li>Step Two</li>
+        <li>Step Three</li>
+    </ol>
+
+</body>
+</html>
